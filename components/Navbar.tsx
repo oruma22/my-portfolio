@@ -1,14 +1,11 @@
-import React from "react";
-
-export const Navbar = () => {
+export function Navbar() {
   return (
-    <nav className="flex justify-between items-center p-6 md:px-16 md:py-8 max-w-7xl mx-auto">
-      <span className="text-xl font-medium tracking-wide text-white">LEMUEL ORUMA.</span>
-      <div className="flex gap-6 text-sm text-gray-400">
-        <a href="https://github.com/oruma22" target="_blank" className="hover:text-white transition-colors">GitHub</a>
-        <a href="https://linkedin.com/in/yourprofile" target="_blank" className="hover:text-white transition-colors">LinkedIn</a>
-        <a href="mailto:your@email.com" className="hover:text-white transition-colors">Contact</a>
+    <nav className="nav container" aria-label="Main navigation">
+      <a href="#top" className="wordmark" aria-label="Lemuel Oruma, home"><span className="monogram">lo<span>.</span></span><span>Lemuel Oruma</span></a>
+      <div className="nav-links">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#stack">Stack</a>
       </div>
+      <a className="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
     </nav>
   );
-};
+}
