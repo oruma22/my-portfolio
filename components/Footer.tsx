@@ -1,12 +1,8 @@
-import React from "react";
-
-export const Footer = () => {
+export function Footer() {
   return (
-    <footer className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
-      <p className="text-gray-500 text-sm">© {new Date().getFullYear()} Oruma. All rights reserved.</p>
-      <div className="flex gap-4">
-        <a href="mailto:your@email.com" className="text-sm font-medium text-gray-400 hover:text-white transition-colors">Contact</a>
-      </div>
+    <footer className="container footer" id="contact">
+      <div className="contact-panel"><div><p className="kicker">LET&apos;S CONNECT</p><h2>Have something<br/>worth building?</h2><p>Explore my work, follow my projects or connect with me on GitHub.</p></div><a className="button primary" href="https://github.com/oruma22" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a></div>
+      <div className="footer-bottom"><a href="#top" className="wordmark"><span className="monogram">lo<span>.</span></span> Lemuel Oruma</a><p>© {new Date().getFullYear()} Lemuel Oruma</p><a href="#top">Back to top ↑</a></div>
     </footer>
   );
-};
+}
