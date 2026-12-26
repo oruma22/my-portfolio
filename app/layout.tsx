@@ -1,35 +1,14 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Lemuel Oruma | Backend Developer & System Architect",
-  description: "Portfolio of Lemuel Oruma, a software engineer specializing in scalable APIs, database optimization, and reliable system infrastructure.",
-  keywords: ["Backend Developer", "Node.js", "TypeScript", "System Architect", "APIs", "Database Optimization"],
+  title: "Lemuel Oruma | Backend Developer & AI Automation",
+  description: "Explore Lemuel Oruma's backend engineering, AI automation and software projects, including Auto Streak and Recipe API.",
+  keywords: ["Lemuel Oruma", "Backend Developer", "AI Automation", "Node.js", "n8n", "TypeScript", "APIs"],
+  openGraph: { title: "Lemuel Oruma — Backend Developer & AI Automation", description: "Dependable APIs, practical automations and AI-powered applications.", type: "website" },
+  icons: { icon: "/portfolio-icon.svg" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
-  );
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="en"><body>{children}</body></html>;
 }
